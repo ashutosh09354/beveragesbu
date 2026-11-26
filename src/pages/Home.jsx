@@ -217,9 +217,9 @@ export default function Home() {
 
     <section className="h-sec"><div className="container h-about">
       <div>
-        <span className="h-eyebrow">About XYZ Beverages</span>
+        <span className="h-eyebrow">About Beverage Wala</span>
         <h2>A distribution partner built around your shelf.</h2>
-        <p className="h-lead">XYZ Beverages is a trusted distribution partner, connecting leading beverage brands with markets across India. Through a strong supply chain, efficient operations and a customer-first approach, we ensure quality products reach consumers everywhere.</p>
+        <p className="h-lead">Beverage Wala is a trusted distribution partner, connecting leading beverage brands with markets across India. Through a strong supply chain, efficient operations and a customer-first approach, we ensure quality products reach consumers everywhere.</p>
         <Link to="/about" className="btn btn-primary">Know More About Us <ArrowRight size={14} /></Link>
         <div className="h-about-icons">{aboutPoints.map(([t], i) => { const I = aboutIcons[i]; return <div key={t}><span><I size={26} strokeWidth={1.6} /></span><b>{t}</b></div>; })}</div>
       </div>
@@ -239,7 +239,7 @@ export default function Home() {
     </div></section>
 
     <section className="h-sec"><div className="container h-why">
-      <div><span className="h-eyebrow">Why XYZ Beverages</span><h2>Why businesses choose us</h2><p className="h-lead">We deliver more than products — we deliver reliable partnerships, operational excellence and nationwide reach.</p></div>
+      <div><span className="h-eyebrow">Why Beverage Wala</span><h2>Why businesses choose us</h2><p className="h-lead">We deliver more than products — we deliver reliable partnerships, operational excellence and nationwide reach.</p></div>
       <div className="h-why-grid">{homeWhy.map(([t, d], i) => { const I = whyIcons[i]; return <div className="h-why-card" key={t}><span className={`h-ico ${i % 2 ? "red" : ""}`}><I size={24} strokeWidth={1.6} /></span><div><h4>{t}</h4><p>{d}</p></div></div>; })}</div>
     </div></section>
 

@@ -116,7 +116,7 @@ export const jobs = [
   ["Territory Sales Executive", "Field sales", "Multiple cities", "Full-time"], ["Warehouse Supervisor", "Operations", "Regional hubs", "Full-time"],
   ["Logistics Planner", "Supply chain", "Head office", "Full-time"], ["Key Account Manager", "Sales", "Metro cities", "Full-time"], ["Accounts Executive", "Finance", "Head office", "Full-time"]
 ];
-export const docs = [["Company profile", "Overview of XYZ Beverages, capabilities and network"], ["Product catalogue", "Brands, categories and pack sizes"], ["Distributor application pack", "Eligibility, documents and onboarding steps"], ["Price list request", "Current price list shared on enquiry"]];
+export const docs = [["Company profile", "Overview of Beverage Wala, capabilities and network"], ["Product catalogue", "Brands, categories and pack sizes"], ["Distributor application pack", "Eligibility, documents and onboarding steps"], ["Price list request", "Current price list shared on enquiry"]];
 export const depots = [["Delhi NCR", "North"], ["Chandigarh", "North"], ["Lucknow", "North"], ["Mumbai", "West"], ["Pune", "West"], ["Ahmedabad", "West"], ["Jaipur", "West"], ["Bengaluru", "South"], ["Chennai", "South"], ["Hyderabad", "South"], ["Kolkata", "East"], ["Bhubaneswar", "East"], ["Patna", "East"], ["Bhopal", "Central"], ["Nagpur", "Central"]];
 
 // ---- reference homepage content ----
@@ -154,7 +154,7 @@ export const homeFaqs = [
   ["How can I become a distributor or partner?", "Send a business enquiry with your company details, location and the products you are interested in. Our team will review it and respond."],
   ["What areas do you currently serve?", "We serve many states across India through regional warehouses. Share your city and we will confirm coverage."],
   ["Do you supply to institutions and businesses?", "Yes. We supply schools, hospitals, corporate offices, hotels, restaurants and event organisers on scheduled or one-time orders."],
-  ["How can I place an enquiry?", "Use the Business Enquiry button on any page, or write to enquiry@xyzbeverages.in. We reply with pack sizes, pricing and delivery details."]
+  ["How can I place an enquiry?", "Use the Business Enquiry button on any page, or write to enquiry@beveragewala.in. We reply with pack sizes, pricing and delivery details."]
 ];
 export const mapPins = [
   [36, 14, "b"], [38, 22, "r"], [29, 30, "b"], [48, 29, "b"], [58, 34, "b"], [21, 43, "b"], [38, 44, "r"], [68, 43, "b"], [63, 52, "b"],

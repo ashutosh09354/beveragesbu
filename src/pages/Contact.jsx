@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import { CheckCircle2, Mail, Phone, MapPin, ArrowUpRight, Building2, Clock3 } from "lucide-react";
 import PageHero from "../components/PageHero";
 
@@ -13,7 +13,7 @@ export default function Contact() {
   const submit = async event => {
     event.preventDefault(); setStatus("sending");
     const url = import.meta.env.VITE_FORM_ENDPOINT;
-    if (!url) { const body = Object.entries(form).map(([k, v]) => `${k}: ${v}`).join("\n"); window.location.href = `mailto:hello@example.com?subject=${encodeURIComponent("Business enquiry from " + form.company)}&body=${encodeURIComponent(body)}`; setStatus(""); setSubmitted(true); return; }
+    if (!url) { const body = Object.entries(form).map(([k, v]) => `${k}: ${v}`).join("\n"); window.location.href = `mailto:info.nestsetu@gmail.com?subject=${encodeURIComponent("Business enquiry from " + form.company)}&body=${encodeURIComponent(body)}`; setStatus(""); setSubmitted(true); return; }
     try { const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(form) }); if (!r.ok) throw new Error(); setStatus(""); setSubmitted(true); }
     catch { setStatus("error"); }
   };
@@ -22,7 +22,7 @@ export default function Contact() {
     <PageHero eyebrow="Business enquiry" title={<>Let's start a<br />business conversation.</>} text="Tell us about your supply requirements, distribution opportunity, or partnership enquiry." image={heroImage} />
     <section className="section contact-section"><div className="container contact-grid">
       <div className="contact-aside"><span className="eyebrow">Get in touch</span><h2>Good business<br />starts with a<br /><em>conversation.</em></h2><p>Share a few details and our team can understand the nature of your enquiry.</p>
-        <div className="contact-detail"><Mail size={18}/><div><small>EMAIL</small><b>hello@example.com</b></div></div><div className="contact-detail"><Phone size={18}/><div><small>PHONE</small><b>+91 00000 00000</b></div></div><div className="contact-detail"><MapPin size={18}/><div><small>OFFICE</small><b>Add verified office address</b></div></div><p className="muted-copy tiny">Replies are sent to the business email you provide.</p>
+        <div className="contact-detail"><Mail size={18}/><div><small>EMAIL</small><b>info.nestsetu@gmail.com</b></div></div><div className="contact-detail"><Phone size={18}/><div><small>PHONE</small><b>+91 9863183340</b></div></div><div className="contact-detail"><MapPin size={18}/><div><small>OFFICE</small><b>50, Weston Street, 4th Floor, Room No. 407, Kolkata - 700012</b></div></div><p className="muted-copy tiny">Replies are sent to the business email you provide.</p>
         <div className="contact-visual" aria-hidden="true"><div className="contact-orb" /><div className="contact-visual-card"><Building2 size={28}/><b>Pan-India supply</b><small>Brands, products &amp; distribution</small></div><div className="contact-visual-pill"><Clock3 size={16}/><span>We respond within one business day</span></div></div>
       </div>
       <form className="enquiry-form" onSubmit={submit}>

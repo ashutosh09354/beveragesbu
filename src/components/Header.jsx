@@ -5,7 +5,7 @@ import { Menu, X, Search, ArrowRight } from "lucide-react";
 const links = [["Home", "/"], ["About Us", "/about"], ["Our Products", "/products"], ["Operations", "/operations"], ["Network", "/network"], ["Resources", "/news"], ["Contact", "/contact"]];
 
 export function Logo({ light }) {
-  return <Link to="/" className={`logo ${light ? "light" : ""}`} aria-label="XYZ Beverages home"><span className="logo-word"><b>XYZ</b><small>BEVERAGES</small></span></Link>;
+  return <Link to="/" className={`logo ${light ? "light" : ""}`} aria-label="Beverage Wala home"><span className="logo-word"><b>BEVERAGE</b><small>WALA</small></span></Link>;
 }
 
 export default function Header() {

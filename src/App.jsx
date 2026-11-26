@@ -10,8 +10,14 @@ import Operations from "./pages/Operations";
 import Network from "./pages/Network";
 import Contact from "./pages/Contact";
 import Privacy from "./pages/Privacy";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import ReturnRefundPolicy from "./pages/ReturnRefundPolicy";
+import CancellationPolicy from "./pages/CancellationPolicy";
+import ShippingDeliveryPolicy from "./pages/ShippingDeliveryPolicy";
+import ProductPricingPolicy from "./pages/ProductPricingPolicy";
+import ContactUsPolicy from "./pages/ContactUsPolicy";
+import CookiePolicy from "./pages/CookiePolicy";
 import Terms from "./pages/Terms";
-import Accessibility from "./pages/Accessibility";
 import { News, Cases, Gallery, Downloads, Careers, Locations } from "./pages/Resources";
 import NotFound from "./pages/NotFound";
 
@@ -28,8 +34,14 @@ export default function App() {
         <Route path="/network" element={<Network />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/privacy" element={<Privacy />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+        <Route path="/return-refund-policy" element={<ReturnRefundPolicy />} />
+        <Route path="/cancellation-policy" element={<CancellationPolicy />} />
+        <Route path="/shipping-delivery" element={<ShippingDeliveryPolicy />} />
+        <Route path="/product-pricing-policy" element={<ProductPricingPolicy />} />
+        <Route path="/contact-us" element={<ContactUsPolicy />} />
+        <Route path="/cookie-policy" element={<CookiePolicy />} />
         <Route path="/terms" element={<Terms />} />
-        <Route path="/accessibility" element={<Accessibility />} />
         <Route path="/news" element={<News />} />
         <Route path="/case-studies" element={<Cases />} />
         <Route path="/gallery" element={<Gallery />} />

@@ -1,11 +1,21 @@
 import React from "react";
-import LegalPage from "../components/LegalPage";
+import { ArrowUpRight, BriefcaseBusiness, FileText, HandCoins, Landmark, LockKeyhole, MessageCircleWarning, Scale, ShieldCheck, TicketCheck } from "lucide-react";
+import { Link } from "react-router-dom";
+
+const policies = [
+  [ShieldCheck, "Privacy Policy", "How personal information may be collected, used, stored, and shared.", "/privacy-policy"],
+  [FileText, "Terms & Conditions", "The terms that govern access to our website and business services.", "/terms"],
+  [HandCoins, "Return & Refund Policy", "Information about returns, replacements, refunds, payment failures, and refund requests.", "/return-refund-policy"],
+  [TicketCheck, "Cancellation Policy", "How to cancel an enquiry, order, or confirmed business arrangement.", "/cancellation-policy"],
+  [BriefcaseBusiness, "Shipping & Delivery", "Information about dispatch, delivery areas, timelines, and handover.", "/shipping-delivery"],
+  [Scale, "Product Pricing Policy", "How product pricing, quotations, availability, and commercial terms are handled.", "/product-pricing-policy"],
+  [LockKeyhole, "Cookie Policy", "How cookies and similar technologies may be used on this website.", "/cookie-policy"],
+  [MessageCircleWarning, "Contact Us", "Get in touch with our team for business enquiries and support.", "/contact-us"],
+];
 
 export default function Privacy() {
-  return <LegalPage eyebrow="LEGAL / PRIVACY" title="Privacy policy" intro="How we collect, use, and protect information shared with XYZ Beverages." updated="October 23, 2026" image="https://images.unsplash.com/photo-1560023907-5f339617ea30?auto=format&fit=crop&w=1800&q=85">
-    <h2>Information we collect</h2><p>We collect the information you choose to send through our enquiry form, such as your name, company, email address, phone number, and message. We may also collect limited technical information, including browser type and pages visited, to keep this website reliable and improve it.</p>
-    <h2>How we use your information</h2><p>We use your information to respond to enquiries, discuss potential business relationships, operate our website, and meet legal or regulatory obligations. We do not sell personal information.</p>
-    <h2>Sharing and retention</h2><p>Information is shared only with service providers and business partners where needed to support these purposes, or where required by law. We retain it only for as long as necessary for the purpose it was collected.</p>
-    <h2>Your choices</h2><p>You may request access to, correction of, or deletion of personal information we hold about you, subject to applicable law. To make a request, contact us at <a href="mailto:hello@example.com">hello@example.com</a>.</p>
-  </LegalPage>;
+  return <div className="privacy-directory-page">
+    <section className="privacy-directory-hero"><div className="container"><span className="eyebrow privacy-directory-eyebrow">LEGAL &amp; PRIVACY</span><h1>Privacy Center</h1><div className="privacy-directory-banner"><div><span>YOUR BUSINESS, YOUR CONFIDENCE</span><p>Find our privacy, ordering, pricing, delivery, and customer-support policies in one place.</p></div><Landmark size={46} strokeWidth={1.4} /></div></div></section>
+    <main className="privacy-directory-main"><div className="container"><div className="privacy-directory-heading"><span className="eyebrow">POLICIES</span><h2>Explore our policies</h2></div><section className="privacy-policy-directory" aria-label="Policies">{policies.map(([Icon, title, description, href]) => <Link className="privacy-directory-card" key={title} to={href}><span className="privacy-directory-icon"><Icon size={17} /></span><span className="privacy-directory-copy"><b>{title}</b><small>{description}</small></span><ArrowUpRight size={16} className="privacy-directory-arrow" /></Link>)}</section></div></main>
+  </div>;
 }
